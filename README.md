@@ -78,6 +78,12 @@ plt.axis('off')
 
 # Closing is dilation followed by erosion
 closed_image = cv2.morphologyEx(image, cv2.MORPH_CLOSE, kernel)
+
+# Display the result of Closing
+plt.imshow(cv2.cvtColor(closed_image, cv2.COLOR_BGR2RGB))
+plt.title("Closing Operation")
+plt.axis('off')
+plt.show()
 ```
 
 ## Output
@@ -87,6 +93,9 @@ closed_image = cv2.morphologyEx(image, cv2.MORPH_CLOSE, kernel)
 
 ## Opening Operation
 <img width="577" height="388" alt="image" src="https://github.com/user-attachments/assets/3209d745-070c-4628-949c-c09b4e796bd3" />
+
+## Closing Operation
+<img width="481" height="426" alt="image" src="https://github.com/user-attachments/assets/a7ca05a6-982e-4710-a9e5-ce8f4c888fe6" />
 
 ## Applications
 ### Opening
